@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0046-permutations](https://github.com/shivambhadane/LeetHub/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/shivambhadane/LeetHub/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/shivambhadane/LeetHub/tree/master/0053-maximum-subarray) |
+| [0054-spiral-matrix](https://github.com/shivambhadane/LeetHub/tree/master/0054-spiral-matrix) |
 | [0078-subsets](https://github.com/shivambhadane/LeetHub/tree/master/0078-subsets) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/shivambhadane/LeetHub/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/shivambhadane/LeetHub/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
@@ -209,6 +210,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/shivambhadane/LeetHub/tree/master/0054-spiral-matrix) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/shivambhadane/LeetHub/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1929-concatenation-of-array](https://github.com/shivambhadane/LeetHub/tree/master/1929-concatenation-of-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/shivambhadane/LeetHub/tree/master/2011-final-value-of-variable-after-performing-operations) |
@@ -237,6 +239,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/shivambhadane/LeetHub/tree/master/0054-spiral-matrix) |
 | [1672-richest-customer-wealth](https://github.com/shivambhadane/LeetHub/tree/master/1672-richest-customer-wealth) |
 ## Heap (Priority Queue)
 |  |
