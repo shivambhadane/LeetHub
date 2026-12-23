@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0724-find-pivot-index](https://github.com/shivambhadane/LeetHub/tree/master/0724-find-pivot-index) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/shivambhadane/LeetHub/tree/master/0747-largest-number-at-least-twice-of-others) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/shivambhadane/LeetHub/tree/master/0852-peak-index-in-a-mountain-array) |
+| [0867-transpose-matrix](https://github.com/shivambhadane/LeetHub/tree/master/0867-transpose-matrix) |
 | [0881-boats-to-save-people](https://github.com/shivambhadane/LeetHub/tree/master/0881-boats-to-save-people) |
 | [0896-monotonic-array](https://github.com/shivambhadane/LeetHub/tree/master/0896-monotonic-array) |
 | [0912-sort-an-array](https://github.com/shivambhadane/LeetHub/tree/master/0912-sort-an-array) |
@@ -218,6 +219,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0054-spiral-matrix](https://github.com/shivambhadane/LeetHub/tree/master/0054-spiral-matrix) |
 | [0566-reshape-the-matrix](https://github.com/shivambhadane/LeetHub/tree/master/0566-reshape-the-matrix) |
+| [0867-transpose-matrix](https://github.com/shivambhadane/LeetHub/tree/master/0867-transpose-matrix) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/shivambhadane/LeetHub/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1929-concatenation-of-array](https://github.com/shivambhadane/LeetHub/tree/master/1929-concatenation-of-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/shivambhadane/LeetHub/tree/master/2011-final-value-of-variable-after-performing-operations) |
@@ -250,6 +252,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/shivambhadane/LeetHub/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/shivambhadane/LeetHub/tree/master/0054-spiral-matrix) |
 | [0566-reshape-the-matrix](https://github.com/shivambhadane/LeetHub/tree/master/0566-reshape-the-matrix) |
+| [0867-transpose-matrix](https://github.com/shivambhadane/LeetHub/tree/master/0867-transpose-matrix) |
 | [1672-richest-customer-wealth](https://github.com/shivambhadane/LeetHub/tree/master/1672-richest-customer-wealth) |
 ## Heap (Priority Queue)
 |  |
