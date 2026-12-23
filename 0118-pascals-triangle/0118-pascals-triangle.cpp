@@ -2,22 +2,18 @@
 class Solution {
 public:
     vector<vector<int>> generate(int numRows) {
-        vector<vector<int>> ans;
-
-        for(int i = 0; i < numRows; i++) {
-            vector<int> row;
-
-            long long val = 1;
-            row.push_back(1);
-
-            for(int j = 1; j <= i; j++) {
-                val = val * (i - j + 1) / j;
-                row.push_back(val);
+        vector<vector<int>> triangle;
+ 
+        for (int row = 0; row < numRows; row++) {
+            vector<int> current(row + 1, 1);
+ 
+            for (int col = 1; col < row; col++) {
+                current[col] = triangle[row - 1][col - 1] + triangle[row - 1][col];
             }
-
-            ans.push_back(row);
+ 
+            triangle.push_back(current);
         }
-
-        return ans;
+ 
+        return triangle;
     }
 };
