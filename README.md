@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0493-reverse-pairs](https://github.com/shivambhadane/LeetHub/tree/master/0493-reverse-pairs) |
 | [0540-single-element-in-a-sorted-array](https://github.com/shivambhadane/LeetHub/tree/master/0540-single-element-in-a-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/shivambhadane/LeetHub/tree/master/0560-subarray-sum-equals-k) |
+| [0566-reshape-the-matrix](https://github.com/shivambhadane/LeetHub/tree/master/0566-reshape-the-matrix) |
 | [0704-binary-search](https://github.com/shivambhadane/LeetHub/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/shivambhadane/LeetHub/tree/master/0724-find-pivot-index) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/shivambhadane/LeetHub/tree/master/0747-largest-number-at-least-twice-of-others) |
@@ -216,6 +217,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/shivambhadane/LeetHub/tree/master/0054-spiral-matrix) |
+| [0566-reshape-the-matrix](https://github.com/shivambhadane/LeetHub/tree/master/0566-reshape-the-matrix) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/shivambhadane/LeetHub/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1929-concatenation-of-array](https://github.com/shivambhadane/LeetHub/tree/master/1929-concatenation-of-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/shivambhadane/LeetHub/tree/master/2011-final-value-of-variable-after-performing-operations) |
@@ -247,6 +249,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0048-rotate-image](https://github.com/shivambhadane/LeetHub/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/shivambhadane/LeetHub/tree/master/0054-spiral-matrix) |
+| [0566-reshape-the-matrix](https://github.com/shivambhadane/LeetHub/tree/master/0566-reshape-the-matrix) |
 | [1672-richest-customer-wealth](https://github.com/shivambhadane/LeetHub/tree/master/1672-richest-customer-wealth) |
 ## Heap (Priority Queue)
 |  |
