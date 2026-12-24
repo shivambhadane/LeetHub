@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0051-n-queens](https://github.com/shivambhadane/LeetHub/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/shivambhadane/LeetHub/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/shivambhadane/LeetHub/tree/master/0054-spiral-matrix) |
+| [0073-set-matrix-zeroes](https://github.com/shivambhadane/LeetHub/tree/master/0073-set-matrix-zeroes) |
 | [0078-subsets](https://github.com/shivambhadane/LeetHub/tree/master/0078-subsets) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/shivambhadane/LeetHub/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/shivambhadane/LeetHub/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
@@ -68,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/shivambhadane/LeetHub/tree/master/0001-two-sum) |
+| [0073-set-matrix-zeroes](https://github.com/shivambhadane/LeetHub/tree/master/0073-set-matrix-zeroes) |
 | [0169-majority-element](https://github.com/shivambhadane/LeetHub/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/shivambhadane/LeetHub/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/shivambhadane/LeetHub/tree/master/0242-valid-anagram) |
@@ -251,6 +253,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0048-rotate-image](https://github.com/shivambhadane/LeetHub/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/shivambhadane/LeetHub/tree/master/0054-spiral-matrix) |
+| [0073-set-matrix-zeroes](https://github.com/shivambhadane/LeetHub/tree/master/0073-set-matrix-zeroes) |
 | [0566-reshape-the-matrix](https://github.com/shivambhadane/LeetHub/tree/master/0566-reshape-the-matrix) |
 | [0867-transpose-matrix](https://github.com/shivambhadane/LeetHub/tree/master/0867-transpose-matrix) |
 | [1672-richest-customer-wealth](https://github.com/shivambhadane/LeetHub/tree/master/1672-richest-customer-wealth) |
