@@ -101,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/shivambhadane/LeetHub/tree/master/0005-longest-palindromic-substring) |
 | [0015-3sum](https://github.com/shivambhadane/LeetHub/tree/master/0015-3sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/shivambhadane/LeetHub/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/shivambhadane/LeetHub/tree/master/0026-remove-duplicates-from-sorted-array) |
@@ -178,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/shivambhadane/LeetHub/tree/master/0005-longest-palindromic-substring) |
 | [0053-maximum-subarray](https://github.com/shivambhadane/LeetHub/tree/master/0053-maximum-subarray) |
 | [0062-unique-paths](https://github.com/shivambhadane/LeetHub/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/shivambhadane/LeetHub/tree/master/0070-climbing-stairs) |
@@ -213,6 +215,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/shivambhadane/LeetHub/tree/master/0005-longest-palindromic-substring) |
 | [0013-roman-to-integer](https://github.com/shivambhadane/LeetHub/tree/master/0013-roman-to-integer) |
 | [0125-valid-palindrome](https://github.com/shivambhadane/LeetHub/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/shivambhadane/LeetHub/tree/master/0242-valid-anagram) |
@@ -396,4 +399,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1021-remove-outermost-parentheses](https://github.com/shivambhadane/LeetHub/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/shivambhadane/LeetHub/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/shivambhadane/LeetHub/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
